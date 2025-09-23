@@ -23,3 +23,4 @@ An interactive Python simulation where users explore three mystical emblems, ref
 
 ```bash
 pip install colorama
+I'm the shadow
